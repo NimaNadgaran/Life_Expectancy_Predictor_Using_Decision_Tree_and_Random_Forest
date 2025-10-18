@@ -1,0 +1,4 @@
+pandas~=2.2.3
+numpy~=2.2.4
+matplotlib~=3.10.1
+scikit-learn~=1.7.2
